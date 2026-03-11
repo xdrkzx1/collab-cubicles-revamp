@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location & Directions | Collab Cubicles</title>
+    <meta name="description" content="Find our workspace at Brigade IRV Centre, Whitefield. Discover nearby transit, commute options, and neighborhood conveniences.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .location-hero {
+            padding: 160px 0 80px;
+            background: var(--light);
+            text-align: center;
+        }
+        .transport-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-top: 40px;
+        }
+        .transport-item {
+            background: var(--white);
+            padding: 32px;
+            border-radius: 12px;
+            border: 1px solid var(--gray-400);
+            box-shadow: var(--shadow-sm);
+        }
+        .transport-item h4 {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 1.25rem;
+        }
+        .transport-item p {
+            color: var(--gray-600);
+            font-size: 0.95rem;
+        }
+        .map-container {
+            width: 100%;
+            height: 450px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--gray-400);
+            box-shadow: var(--shadow-md);
+            margin: 60px 0;
+            background: #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        /* We are placing an image instead of a real google map iframe for MVP demo purpose */
+        .map-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .map-overlay {
+            position: absolute;
+            background: rgba(255,255,255,0.9);
+            padding: 24px;
+            border-radius: 12px;
+            box-shadow: var(--shadow-lg);
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            backdrop-filter: blur(4px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"></span>
+                Collab Cubicles
+            </a>
+            <nav class="desktop-nav">
+                <ul>
+                    <li class="dropdown">
+                        <a href="workspaces.html">Workspaces</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="open-desks.html">Open Desks</a></li>
+                            <li><a href="dedicated-desks.html">Dedicated Desks</a></li>
+                            <li><a href="private-cabins.html">Private Cabins</a></li>
+                            <li><a href="meeting-rooms.html">Meeting Rooms</a></li>
+                            <li><a href="virtual-office.html">Virtual Office</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="pricing.html">Plans & Pricing</a></li>
+                    <li><a href="community.html">Community</a></li>
+                    <li><a href="location.html" style="color:var(--primary);">Location</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-primary" onclick="openTourModal()">Book a Tour</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Location Hero -->
+    <section class="location-hero">
+        <div class="container">
+            <div class="badge">Prime Location</div>
+            <h1>Coworking Space in <span class="highlight">Whitefield</span></h1>
+            <p style="font-size: 1.25rem; color: var(--gray-600); max-width: 600px; margin: 0 auto;">Brigade IRV Centre provides a Grade A corporate context right in the neighborhood, putting you near major IT Parks and seamless transit.</p>
+        </div>
+    </section>
+
+    <!-- Directions and Map -->
+    <section class="section">
+        <div class="container">
+            
+            <div class="location-wrapper" style="align-items: flex-start;">
+                <div>
+                    <h2 style="font-size: 2rem; margin-bottom: 24px;">Brigade IRV Centre</h2>
+                    <p style="color: var(--gray-600); margin-bottom: 24px;">Nallurhalli, Whitefield, Bengaluru, Karnataka 560066</p>
+                    <p>Situated within an award-winning campus, Collab Cubicles offers a professional business address alongside startups and multinational agencies alike.</p>
+                    
+                    <div class="transport-grid">
+                        <div class="transport-item">
+                            <h4>🚇 Metro Access</h4>
+                            <p>Just a 5-minute commute from the Nallurhalli Metro Station on the Purple Line, directly connecting to Indiranagar and MG Road.</p>
+                        </div>
+                        <div class="transport-item">
+                            <h4>🚗 Parking</h4>
+                            <p>Ample onsite multi-level parking is available within the campus for both 2-wheelers and 4-wheelers.</p>
+                        </div>
+                        <div class="transport-item">
+                            <h4>☕ Neighborhood</h4>
+                            <p>Surrounded by bustling food courts, premium cafes, gyms, and ATMs right within a 200m walking radius.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="map-container">
+                        <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=800" alt="Map View">
+                        <div class="map-overlay">
+                            <h4 style="margin-bottom: 12px;">Get Directions</h4>
+                            <button class="btn btn-primary" onclick="window.open('https://maps.google.com/?q=Brigade+IRV+Centre+Whitefield')">Open in Google Maps</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta text-center" style="padding: 100px 0;">
+        <div class="container">
+            <h2>See the Campus for Yourself.</h2>
+            <p>Schedule a visit to discover why top teams choose to work here.</p>
+            <button class="btn btn-outline mt-4" style="background:#fff;" onclick="openTourModal()">Schedule Visit</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo text-white">
+                        <span class="logo-icon bg-white"></span>
+                        Collab Cubicles
+                    </a>
+                    <p class="mt-4 opacity-75">Premium, flexible workspaces designed for the modern professional in East Bengaluru.</p>
+                </div>
+                <div>
+                    <h4>Workspaces</h4>
+                    <ul>
+                        <li><a href="open-desks.html">Open Desks</a></li>
+                        <li><a href="dedicated-desks.html">Dedicated Desks</a></li>
+                        <li><a href="private-cabins.html">Private Cabins</a></li>
+                        <li><a href="meeting-rooms.html">Meeting Rooms</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="community.html">Community</a></li>
+                        <li><a href="location.html">Location</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📍 Brigade IRV Centre, Whitefield</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>✉️ hello@collabcubicles.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Collab Cubicles. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        fetch('index.html')
+            .then(res => res.text())
+            .then(data => {
+                const parser = new DOMParser();
+                const doc = parser.parseFromString(data, 'text/html');
+                const modal = doc.getElementById('tourModal');
+                if(modal) {
+                    document.body.appendChild(modal);
+                }
+            });
+    </script>
+</body>
+</html>

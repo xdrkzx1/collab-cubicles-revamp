@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Office | Collab Cubicles</title>
+    <meta name="description" content="Establish your business presence. Premium mailing address and registration services in Whitefield.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .workspace-hero {
+            padding: 160px 0 80px;
+            background: linear-gradient(rgba(2, 6, 23, 0.8), rgba(2, 6, 23, 0.9)), url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            text-align: center;
+        }
+        .workspace-hero h1 {
+            color: var(--white);
+            margin-bottom: 24px;
+        }
+        .workspace-hero .badge {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: var(--white);
+        }
+        .workspace-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 60px;
+        }
+        .workspace-details h2 {
+            margin-bottom: 24px;
+        }
+        .workspace-meta {
+            background: var(--light);
+            padding: 32px;
+            border-radius: 16px;
+            border: 1px solid var(--gray-400);
+            position: sticky;
+            top: 100px;
+        }
+        .workspace-meta h3 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 24px;
+        }
+        .workspace-meta h3 span {
+            font-size: 1rem;
+            color: var(--gray-600);
+            font-weight: 500;
+        }
+        .meta-list {
+            margin-bottom: 32px;
+        }
+        .meta-list li {
+            border-bottom: 1px solid var(--gray-400);
+            padding: 16px 0;
+            display: flex;
+            justify-content: space-between;
+        }
+        .meta-list li strong {
+            color: var(--dark);
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-top: 40px;
+        }
+        .gallery img {
+            border-radius: 12px;
+            height: 250px;
+            object-fit: cover;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"></span>
+                Collab Cubicles
+            </a>
+            <nav class="desktop-nav">
+                <ul>
+                    <li class="dropdown">
+                        <a href="workspaces.html" style="color:var(--primary);">Workspaces</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="open-desks.html">Open Desks</a></li>
+                            <li><a href="dedicated-desks.html">Dedicated Desks</a></li>
+                            <li><a href="private-cabins.html">Private Cabins</a></li>
+                            <li><a href="meeting-rooms.html">Meeting Rooms</a></li>
+                            <li><a href="virtual-office.html">Virtual Office</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="pricing.html">Plans & Pricing</a></li>
+                    <li><a href="community.html">Community</a></li>
+                    <li><a href="location.html">Location</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-primary" onclick="openTourModal()">Book a Tour</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Workspace Hero -->
+    <section class="workspace-hero">
+        <div class="container" style="max-width: 800px;">
+            <div class="badge">Business Presence</div>
+            <h1>Virtual Office</h1>
+            <p style="font-size: 1.25rem; color: var(--gray-400);">Project a professional corporate image without the physical overhead. Perfect for GST registration and remote entities.</p>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="section">
+        <div class="container workspace-content">
+            <div class="workspace-details">
+                <h2>Ideal for Remote Agencies & Solopreneurs</h2>
+                <p>A prestigious business address at Brigade IRV Centre builds trust with your clients. Handle your government registrations and inbound mail smoothly while you continue to operate entirely remote.</p>
+                
+                <h3 style="margin: 40px 0 20px;">What's Included?</h3>
+                <ul class="features-list">
+                    <li><strong>Premium Business Address</strong> for your website and cards</li>
+                    <li><strong>Company/GST Registration</strong> compliance support</li>
+                    <li><strong>Mail & Courier Handling</strong> with immediate notifications</li>
+                    <li><strong>Reception Services</strong> to direct your essential guests</li>
+                    <li><strong>Access to Meeting Rooms</strong> at a discounted member rate</li>
+                </ul>
+
+                <div class="gallery">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=800" alt="Remote Work">
+                    <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&q=80&w=800" alt="Finance">
+                </div>
+            </div>
+
+            <div>
+                <div class="workspace-meta">
+                    <h3>₹2,000<span>/month</span></h3>
+                    <ul class="meta-list">
+                        <li><span>Physical Seating</span> <strong>None</strong></li>
+                        <li><span>Mail Handling</span> <strong>Included</strong></li>
+                        <li><span>GST Registration</span> <strong>Eligible</strong></li>
+                        <li><span>Meeting Rooms</span> <strong>Discounted Add-on</strong></li>
+                        <li><span>Billing Cycle</span> <strong>Annual Recommended</strong></li>
+                    </ul>
+                    <button class="btn btn-primary btn-block btn-large mt-4" onclick="openTourModal()">Enquire Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo text-white">
+                        <span class="logo-icon bg-white"></span>
+                        Collab Cubicles
+                    </a>
+                    <p class="mt-4 opacity-75">Premium, flexible workspaces designed for the modern professional in East Bengaluru.</p>
+                </div>
+                <div>
+                    <h4>Workspaces</h4>
+                    <ul>
+                        <li><a href="open-desks.html">Open Desks</a></li>
+                        <li><a href="dedicated-desks.html">Dedicated Desks</a></li>
+                        <li><a href="private-cabins.html">Private Cabins</a></li>
+                        <li><a href="meeting-rooms.html">Meeting Rooms</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="community.html">Community</a></li>
+                        <li><a href="location.html">Location</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📍 Brigade IRV Centre, Whitefield</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>✉️ hello@collabcubicles.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Collab Cubicles. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        fetch('index.html')
+            .then(res => res.text())
+            .then(data => {
+                const parser = new DOMParser();
+                const doc = parser.parseFromString(data, 'text/html');
+                const modal = doc.getElementById('tourModal');
+                if(modal) {
+                    document.body.appendChild(modal);
+                }
+            });
+    </script>
+</body>
+</html>

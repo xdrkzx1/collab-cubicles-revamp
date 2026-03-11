@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meeting Rooms | Collab Cubicles</title>
+    <meta name="description" content="On-demand, A/V equipped meeting rooms in Whitefield. Pitch clients and host team standups in a professional environment.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .workspace-hero {
+            padding: 160px 0 80px;
+            background: linear-gradient(rgba(2, 6, 23, 0.8), rgba(2, 6, 23, 0.9)), url('https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            text-align: center;
+        }
+        .workspace-hero h1 {
+            color: var(--white);
+            margin-bottom: 24px;
+        }
+        .workspace-hero .badge {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: var(--white);
+        }
+        .workspace-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 60px;
+        }
+        .workspace-details h2 {
+            margin-bottom: 24px;
+        }
+        .workspace-meta {
+            background: var(--light);
+            padding: 32px;
+            border-radius: 16px;
+            border: 1px solid var(--gray-400);
+            position: sticky;
+            top: 100px;
+        }
+        .workspace-meta h3 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 24px;
+        }
+        .workspace-meta h3 span {
+            font-size: 1rem;
+            color: var(--gray-600);
+            font-weight: 500;
+        }
+        .meta-list {
+            margin-bottom: 32px;
+        }
+        .meta-list li {
+            border-bottom: 1px solid var(--gray-400);
+            padding: 16px 0;
+            display: flex;
+            justify-content: space-between;
+        }
+        .meta-list li strong {
+            color: var(--dark);
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-top: 40px;
+        }
+        .gallery img {
+            border-radius: 12px;
+            height: 250px;
+            object-fit: cover;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"></span>
+                Collab Cubicles
+            </a>
+            <nav class="desktop-nav">
+                <ul>
+                    <li class="dropdown">
+                        <a href="workspaces.html" style="color:var(--primary);">Workspaces</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="open-desks.html">Open Desks</a></li>
+                            <li><a href="dedicated-desks.html">Dedicated Desks</a></li>
+                            <li><a href="private-cabins.html">Private Cabins</a></li>
+                            <li><a href="meeting-rooms.html">Meeting Rooms</a></li>
+                            <li><a href="virtual-office.html">Virtual Office</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="pricing.html">Plans & Pricing</a></li>
+                    <li><a href="community.html">Community</a></li>
+                    <li><a href="location.html">Location</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-primary" onclick="openTourModal()">Book a Tour</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Workspace Hero -->
+    <section class="workspace-hero">
+        <div class="container" style="max-width: 800px;">
+            <div class="badge">On-Demand</div>
+            <h1>Meeting Rooms</h1>
+            <p style="font-size: 1.25rem; color: var(--gray-400);">State-of-the-art A/V equipped rooms available to book by the hour, designed to impress clients and inspire teams.</p>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="section">
+        <div class="container workspace-content">
+            <div class="workspace-details">
+                <h2>Ideal for Client Pitches & Team Syncs</h2>
+                <p>Need a professional environment for that crucial presentation? Our meeting rooms are fully soundproofed and feature ultra-fast Wi-Fi, Apple TV displays, and comfortable executive seating to ensure your meetings run flawlessly.</p>
+                
+                <h3 style="margin: 40px 0 20px;">What's Included?</h3>
+                <ul class="features-list">
+                    <li><strong>HD Smart Displays</strong> with easy wireless casting</li>
+                    <li><strong>High-quality whiteboards</strong> with markers provided</li>
+                    <li><strong>Priority WiFi</strong> network specifically for conferencing</li>
+                    <li><strong>Guest reception</strong> check-in at the front desk</li>
+                    <li><strong>Tea/Coffee service</strong> arrangements for your guests</li>
+                </ul>
+
+                <div class="gallery">
+                    <img src="https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&q=80&w=800" alt="Meeting Room">
+                    <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&q=80&w=800" alt="Presentation Screen">
+                </div>
+            </div>
+
+            <div>
+                <div class="workspace-meta">
+                    <h3>From ₹500<span>/hour</span></h3>
+                    <ul class="meta-list">
+                        <li><span>Capacity</span> <strong>4 to 12 Seaters</strong></li>
+                        <li><span>Availability</span> <strong>Book On Demand</strong></li>
+                        <li><span>A/V Setup</span> <strong>Included</strong></li>
+                        <li><span>Whiteboard</span> <strong>Included</strong></li>
+                        <li><span>Non-Members</span> <strong>Welcome</strong></li>
+                    </ul>
+                    <button class="btn btn-primary btn-block btn-large mt-4" onclick="openTourModal()">Book a Room</button>
+                    <p class="text-center mt-4" style="font-size:0.875rem; color:var(--gray-600);">Discounts available for bulk hours and current members.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo text-white">
+                        <span class="logo-icon bg-white"></span>
+                        Collab Cubicles
+                    </a>
+                    <p class="mt-4 opacity-75">Premium, flexible workspaces designed for the modern professional in East Bengaluru.</p>
+                </div>
+                <div>
+                    <h4>Workspaces</h4>
+                    <ul>
+                        <li><a href="open-desks.html">Open Desks</a></li>
+                        <li><a href="dedicated-desks.html">Dedicated Desks</a></li>
+                        <li><a href="private-cabins.html">Private Cabins</a></li>
+                        <li><a href="meeting-rooms.html">Meeting Rooms</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="community.html">Community</a></li>
+                        <li><a href="location.html">Location</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📍 Brigade IRV Centre, Whitefield</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>✉️ hello@collabcubicles.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Collab Cubicles. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        fetch('index.html')
+            .then(res => res.text())
+            .then(data => {
+                const parser = new DOMParser();
+                const doc = parser.parseFromString(data, 'text/html');
+                const modal = doc.getElementById('tourModal');
+                if(modal) {
+                    document.body.appendChild(modal);
+                }
+            });
+    </script>
+</body>
+</html>

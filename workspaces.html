@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workspaces Overview | Collab Cubicles</title>
+    <meta name="description" content="Explore our flexible workspace offerings in Whitefield. From single desks to private suites built for modern teams.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"></span>
+                Collab Cubicles
+            </a>
+            <nav class="desktop-nav">
+                <ul>
+                    <li class="dropdown">
+                        <a href="workspaces.html" style="color:var(--primary);">Workspaces</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="open-desks.html">Open Desks</a></li>
+                            <li><a href="dedicated-desks.html">Dedicated Desks</a></li>
+                            <li><a href="private-cabins.html">Private Cabins</a></li>
+                            <li><a href="meeting-rooms.html">Meeting Rooms</a></li>
+                            <li><a href="virtual-office.html">Virtual Office</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="pricing.html">Plans & Pricing</a></li>
+                    <li><a href="community.html">Community</a></li>
+                    <li><a href="location.html">Location</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-primary" onclick="openTourModal()">Book a Tour</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Workspaces Hero -->
+    <section style="padding: 160px 0 80px; background: var(--light); text-align: center;">
+        <div class="container">
+            <h1>Start with a <span class="highlight">Desk.</span> Scale to a <span class="highlight">Cabin.</span></h1>
+            <p style="font-size: 1.25rem; color: var(--gray-600); max-width: 600px; margin: 0 auto;">No matter where you are in your growth journey, our flexible infrastructure adapts to you. Move in today.</p>
+        </div>
+    </section>
+
+    <!-- Workspaces Cards -->
+    <section class="section">
+        <div class="container">
+            <div class="grid cards-grid">
+                
+                <div class="card workspace-card hover-lift">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1527192491265-7e15c55b1ed2?auto=format&fit=crop&q=80&w=800');">
+                        <div class="card-tag">Hot Desk</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Open Desks</h3>
+                        <p class="desc">Flexible seating in our vibrant open-plan area. Perfect for freelancers and drop-ins.</p>
+                        <div class="card-footer">
+                            <span class="price">From ₹5,000<span>/mo</span></span>
+                            <a href="open-desks.html" class="link-arrow">Details <span>&rarr;</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card workspace-card hover-lift">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800');">
+                        <div class="card-tag">Reserved</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Dedicated Desks</h3>
+                        <p class="desc">Your own permanent desk with a locker. Leave your monitors and gear overnight securely.</p>
+                        <div class="card-footer">
+                            <span class="price">From ₹8,000<span>/mo</span></span>
+                            <a href="dedicated-desks.html" class="link-arrow">Details <span>&rarr;</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card workspace-card hover-lift">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1556761175-5973dc0f32d7?auto=format&fit=crop&q=80&w=800');">
+                        <div class="card-tag">Teams</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Private Cabins</h3>
+                        <p class="desc">Enclosed, secure offices for teams of 3 to 15. Customize your layout to fit your culture.</p>
+                        <div class="card-footer">
+                            <span class="price">Get Quote</span>
+                            <a href="private-cabins.html" class="link-arrow">Details <span>&rarr;</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card workspace-card hover-lift">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&q=80&w=800');">
+                        <div class="card-tag">On-Demand</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Meeting Rooms</h3>
+                        <p class="desc">A/V equipped rooms available to book by the hour, designed for impressive client pitches.</p>
+                        <div class="card-footer">
+                            <span class="price">From ₹500<span>/hr</span></span>
+                            <a href="meeting-rooms.html" class="link-arrow">Details <span>&rarr;</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card workspace-card hover-lift">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=800');">
+                        <div class="card-tag">Presence</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Virtual Office</h3>
+                        <p class="desc">Premium business address, mail handling, and company registration support in Whitefield.</p>
+                        <div class="card-footer">
+                            <span class="price">From ₹2,000<span>/mo</span></span>
+                            <a href="virtual-office.html" class="link-arrow">Details <span>&rarr;</span></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo text-white">
+                        <span class="logo-icon bg-white"></span>
+                        Collab Cubicles
+                    </a>
+                    <p class="mt-4 opacity-75">Premium, flexible workspaces designed for the modern professional in East Bengaluru.</p>
+                </div>
+                <div>
+                    <h4>Workspaces</h4>
+                    <ul>
+                        <li><a href="open-desks.html">Open Desks</a></li>
+                        <li><a href="dedicated-desks.html">Dedicated Desks</a></li>
+                        <li><a href="private-cabins.html">Private Cabins</a></li>
+                        <li><a href="meeting-rooms.html">Meeting Rooms</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="community.html">Community</a></li>
+                        <li><a href="location.html">Location</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📍 Brigade IRV Centre, Whitefield</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>✉️ hello@collabcubicles.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Collab Cubicles. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        fetch('index.html')
+            .then(res => res.text())
+            .then(data => {
+                const parser = new DOMParser();
+                const doc = parser.parseFromString(data, 'text/html');
+                const modal = doc.getElementById('tourModal');
+                if(modal) {
+                    document.body.appendChild(modal);
+                }
+            });
+    </script>
+</body>
+</html>

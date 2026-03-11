@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plans & Pricing | Collab Cubicles</title>
+    <meta name="description" content="Affordable and flexible coworking plans at Brigade IRV Centre, Whitefield. Compare open desks, dedicated desks, and private cabins.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .pricing-hero {
+            padding: 160px 0 80px;
+            background: var(--light);
+            text-align: center;
+        }
+        .pricing-table-wrap {
+            overflow-x: auto;
+            margin: 60px 0;
+            background: var(--white);
+            border-radius: 16px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--gray-400);
+        }
+        .pricing-table {
+            width: 100%;
+            min-width: 800px;
+            border-collapse: collapse;
+        }
+        .pricing-table th, .pricing-table td {
+            padding: 24px;
+            text-align: left;
+            border-bottom: 1px solid var(--gray-400);
+        }
+        .pricing-table th {
+            background: var(--dark);
+            color: var(--white);
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            position: sticky;
+            top: 0;
+        }
+        .pricing-table th:first-child {
+            border-top-left-radius: 16px;
+        }
+        .pricing-table th:last-child {
+            border-top-right-radius: 16px;
+        }
+        .pricing-table tr:last-child td {
+            border-bottom: none;
+        }
+        .pricing-table .price-val {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        .pricing-table .price-val span {
+            font-size: 0.875rem;
+            color: var(--gray-600);
+            font-weight: 400;
+        }
+        .check-icon {
+            color: #10b981;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"></span>
+                Collab Cubicles
+            </a>
+            <nav class="desktop-nav">
+                <ul>
+                    <li class="dropdown">
+                        <a href="workspaces.html">Workspaces</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="open-desks.html">Open Desks</a></li>
+                            <li><a href="dedicated-desks.html">Dedicated Desks</a></li>
+                            <li><a href="private-cabins.html">Private Cabins</a></li>
+                            <li><a href="meeting-rooms.html">Meeting Rooms</a></li>
+                            <li><a href="virtual-office.html">Virtual Office</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="pricing.html" style="color:var(--primary);">Plans & Pricing</a></li>
+                    <li><a href="community.html">Community</a></li>
+                    <li><a href="location.html">Location</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-primary" onclick="openTourModal()">Book a Tour</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Pricing Hero -->
+    <section class="pricing-hero">
+        <div class="container">
+            <div class="badge">Transparent Pricing</div>
+            <h1>Simple <span class="highlight">Plans</span> for Ambitious Teams</h1>
+            <p style="font-size: 1.25rem; color: var(--gray-600); max-width: 600px; margin: 0 auto;">No hidden fees. Flexible commitments. Choose the space that perfectly fits your workflow and budget.</p>
+        </div>
+    </section>
+
+    <!-- Pricing Table Section -->
+    <section class="section">
+        <div class="container">
+            <div class="pricing-table-wrap">
+                <table class="pricing-table">
+                    <thead>
+                        <tr>
+                            <th>Plan Details</th>
+                            <th>Cost</th>
+                            <th>Access Hours</th>
+                            <th>Meeting Rooms</th>
+                            <th>Who it's for</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <strong>Day Pass</strong>
+                                <p style="font-size:0.875rem; color:var(--gray-600);">Drop in for the day</p>
+                            </td>
+                            <td class="price-val">₹500<span>/day</span></td>
+                            <td>Business Hours</td>
+                            <td>Add-on</td>
+                            <td>Nomads, Drop-ins</td>
+                            <td><button class="btn btn-outline" onclick="openTourModal()">Enquire</button></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>Flex / Open Desk</strong>
+                                <p style="font-size:0.875rem; color:var(--gray-600);">Any available seat</p>
+                            </td>
+                            <td class="price-val">₹5,000<span>/mo</span></td>
+                            <td>Business Hours</td>
+                            <td>2 Credits/mo</td>
+                            <td>Freelancers, Remote</td>
+                            <td><button class="btn btn-primary" onclick="openTourModal()">Book Tour</button></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>Dedicated Desk</strong>
+                                <p style="font-size:0.875rem; color:var(--gray-600);">Your own permanent desk</p>
+                            </td>
+                            <td class="price-val">₹8,000<span>/mo</span></td>
+                            <td>24/7 Access</td>
+                            <td>5 Credits/mo</td>
+                            <td>Founders, Core Teams</td>
+                            <td><button class="btn btn-primary" onclick="openTourModal()">Book Tour</button></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>Private Cabin</strong>
+                                <p style="font-size:0.875rem; color:var(--gray-600);">Customizable locked suite</p>
+                            </td>
+                            <td class="price-val">Ranges</td>
+                            <td>24/7 Access</td>
+                            <td>Generous Credits</td>
+                            <td>Startups (3-15 pax)</td>
+                            <td><button class="btn btn-secondary" onclick="openTourModal()">Get Quote</button></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>Virtual Office</strong>
+                                <p style="font-size:0.875rem; color:var(--gray-600);">Premium business address</p>
+                            </td>
+                            <td class="price-val">₹2,000<span>/mo</span></td>
+                            <td>N/A</td>
+                            <td>Add-on</td>
+                            <td>Remote Agencies</td>
+                            <td><button class="btn btn-outline" onclick="openTourModal()">Enquire</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <p class="text-center mt-4" style="color: var(--gray-600);">
+                *Exact pricing depends on current availability and contract duration. We encourage a site tour to build your final proposal.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo text-white">
+                        <span class="logo-icon bg-white"></span>
+                        Collab Cubicles
+                    </a>
+                    <p class="mt-4 opacity-75">Premium, flexible workspaces designed for the modern professional in East Bengaluru.</p>
+                </div>
+                <div>
+                    <h4>Workspaces</h4>
+                    <ul>
+                        <li><a href="open-desks.html">Open Desks</a></li>
+                        <li><a href="dedicated-desks.html">Dedicated Desks</a></li>
+                        <li><a href="private-cabins.html">Private Cabins</a></li>
+                        <li><a href="meeting-rooms.html">Meeting Rooms</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="community.html">Community</a></li>
+                        <li><a href="location.html">Location</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📍 Brigade IRV Centre, Whitefield</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>✉️ hello@collabcubicles.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Collab Cubicles. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Include Modal using script dynamically for DRY -->
+    <script src="script.js"></script>
+    <script>
+        // Inject modal into DOM since we are using plain HTML
+        fetch('index.html')
+            .then(res => res.text())
+            .then(data => {
+                const parser = new DOMParser();
+                const doc = parser.parseFromString(data, 'text/html');
+                const modal = doc.getElementById('tourModal');
+                if(modal) {
+                    document.body.appendChild(modal);
+                }
+            });
+    </script>
+</body>
+</html>
